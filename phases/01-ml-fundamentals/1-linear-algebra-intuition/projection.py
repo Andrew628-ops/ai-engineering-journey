@@ -1,3 +1,9 @@
+def subtract(a, b):
+    result = []
+    for x, y in zip(a, b):
+        result.append(x - y)
+    return result
+
 def dot(a, b):
     total = 0
     for x, y in zip(a, b):
@@ -15,5 +21,5 @@ def project(v, d):
 print(project([2, 6], [1, 2]))
 print(project([2, 6], [1, 0]))
 print(project([2, 6], [0, 1]))
-print(project([2, 6], [2, 4]))
-print(project([2, 6], [0, 0]))
+print(project([3, 2], [1, 0]))
+# print(project([2, 6], [0, 0]))
